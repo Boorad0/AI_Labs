@@ -1,0 +1,7 @@
+{
+  "model": "bge-m3",
+  "chunks": 40,
+  "dimension": 1024,
+  "normalized": true,
+  "build_time_s": 1.26
+}

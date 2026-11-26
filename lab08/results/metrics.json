@@ -1,0 +1,36 @@
+{
+  "embed_model": "bge-m3",
+  "llm": "qwen:latest",
+  "configs": {
+    "k=2": {
+      "questions": 16,
+      "recall@k": 0.917,
+      "mrr": 0.958,
+      "mean_context_chars": 383.812,
+      "mean_time_s": 1.459,
+      "mean_answer_score_of_10": "не заполнено",
+      "auto_refusal_share_no_answer_%": 100.0,
+      "invalid_citation_runs": 0
+    },
+    "k=4": {
+      "questions": 16,
+      "recall@k": 0.958,
+      "mrr": 0.958,
+      "mean_context_chars": 765.062,
+      "mean_time_s": 2.036,
+      "mean_answer_score_of_10": "не заполнено",
+      "auto_refusal_share_no_answer_%": 100.0,
+      "invalid_citation_runs": 0
+    },
+    "k=8": {
+      "questions": 16,
+      "recall@k": 1.0,
+      "mrr": 0.958,
+      "mean_context_chars": 1521.75,
+      "mean_time_s": 2.551,
+      "mean_answer_score_of_10": "не заполнено",
+      "auto_refusal_share_no_answer_%": 100.0,
+      "invalid_citation_runs": 0
+    }
+  }
+}
