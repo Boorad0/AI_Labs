@@ -1,0 +1,20 @@
+{
+  "prompt_version": "v1",
+  "base_experiment": "base_dense_600_100_k4",
+  "experiments": [
+    {"experiment_id": "dense_300_100_k4", "chunk_size": 300, "overlap": 100, "search_mode": "dense", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "base_dense_600_100_k4", "chunk_size": 600, "overlap": 100, "search_mode": "dense", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "dense_1200_100_k4", "chunk_size": 1200, "overlap": 100, "search_mode": "dense", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "dense_600_0_k4", "chunk_size": 600, "overlap": 0, "search_mode": "dense", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "dense_600_200_k4", "chunk_size": 600, "overlap": 200, "search_mode": "dense", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "dense_600_100_k2", "chunk_size": 600, "overlap": 100, "search_mode": "dense", "candidate_n": 12, "top_k": 2},
+    {"experiment_id": "dense_600_100_k8", "chunk_size": 600, "overlap": 100, "search_mode": "dense", "candidate_n": 12, "top_k": 8},
+    {"experiment_id": "hybrid_600_100_k4", "chunk_size": 600, "overlap": 100, "search_mode": "hybrid", "candidate_n": 12, "top_k": 4},
+    {"experiment_id": "rerank_600_100_k4", "chunk_size": 600, "overlap": 100, "search_mode": "dense+rerank", "candidate_n": 12, "top_k": 4}
+  ],
+  "answer_review": {
+    "repeats": 2,
+    "answerable_questions": ["q02", "q03", "q05", "q06", "q08", "q10", "q12", "q17", "q20", "q22"],
+    "unanswerable_questions": ["q13", "q14", "q15", "q16", "q25"]
+  }
+}

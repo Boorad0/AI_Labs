@@ -133,6 +133,30 @@ AI_Labs/
 │   │   └── queries_lr7.jsonl
 │   └── results/
 │   
+├── lab09/
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── configs/
+│   │   └── experiments.json
+│   ├── data/
+│   │   ├── corpus.jsonl
+│   │   ├── questions.jsonl
+│   │   └── source/           
+│   ├── src/
+│   │   ├── common.py          
+│   │   ├── llm.py             
+│   │   ├── build_data.py      
+│   │   ├── prepare_chunks.py  
+│   │   ├── search.py          
+│   │   ├── metrics.py         
+│   │   ├── evaluate.py       
+│   │   ├── answers.py         
+│   │   └── plots.py      
+│   │── results/
+│   └── figures/
+│
 └── .gitignore
 ```
 

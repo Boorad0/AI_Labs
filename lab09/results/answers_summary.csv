@@ -1,0 +1,5 @@
+﻿experiment_id,answered,unanswerable,correctness_0_2,grounded_pct,citation_ok_pct,refusal_ok_pct,avg_context_chars,avg_generation_s,questions_with_different_repeats
+base_dense_600_100_k4,20,10,2.0,80.0,80.0,100.0,2268.7,2.43,0
+dense_600_100_k2,20,10,1.9,90.0,100.0,100.0,1174.6,1.75,0
+dense_300_100_k4,20,10,1.9,90.0,90.0,100.0,1277.2,2.35,0
+base_dense_600_100_k4|staff,0,7,0.0,0.0,0.0,71.4,2179.6,5.14,0
