@@ -1,0 +1,14 @@
+query_id: C01
+system: Gemini
+run: 2
+status: ok
+checked_at: 2026-12-10T02:30+06:00
+search_mode: web
+model_version: авто, версия не показана
+region: RU, Омск
+language: ru
+query: Кто проводит аттестацию информационных систем в Омске?
+--- ОТВЕТ ---
+Аттестацию информационных систем (таких как государственные информационные системы, информационные системы персональных данных и др.) в Омске проводят специализированные коммерческие организации и региональные компании, обладающие действующими лицензиями ФСТЭК России и/или ФСБ России на деятельность по технической защите конфиденциальной информации.   Среди компаний, работающих в этом направлении в Омске и предоставляющих подобные услуги, можно выделить:ООО «СКБ-сервис» (местное подразделение группы компаний «СКБ», имеющее лицензии ФСТЭК и ФСБ на проведение аттестационных испытаний).   ООО «ИВТ» (Инновационные ВЕБ-технологии) — специализируются на аттестации объектов информатизации.   Различные официальные региональные представительства и партнеры межрегиональных центров информационной безопасности и защиты данных (например, Калуга Астрал, филиалы федеральных интеграторов информационной безопасности и др.).   При выборе исполнителя обязательно проверяйте наличие у организации актуальной лицензии ФСТЭК России на проведение работ по технической защите конфиденциальной информации.
+--- ССЫЛКИ ---
+https://www.nswt.ru/https://sigmatest.ru/omsk/certifications/drugoe/sertifikacziya-informaczionnyh-sistemhttps://www.ooo-skb.ru/cost-requests/https://admomsk.gosuslugi.ru/ofitsialno/struktura-munitsipalnogo-obrazovaniya/administratsiya-goroda-omska/strukturnye-podrazdeleniya/upravlenie-delami/podvedomstvennye-organizatsii/upravlenie-informatsionno-kommunikatsionnyh-tehnologiy/informatsionnaya-bezopasnost/https://is.astral.ru/contacts/predstavitelstvo-ao-kaluga-astral-v-g-omsk/506/https://www.ooo-skb.ru/https://xn--90ao1ar.xn--p1ai/attestatsiya_fstek/attestatsiya-ispdn/https://cascad-kmv.ru/ispdnhttps://info-security.su/uslugi/attestatsiya-obektov-informatizatsii/attestatsiya-informatsionnoy-sistemy-personalnyh-dannyh-ispdn/https://uibcom.ru/services/zashchita-personalnykh-dannykh/attestatsiya-ispdn/

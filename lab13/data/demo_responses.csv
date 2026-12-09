@@ -1,0 +1,7 @@
+query_id,intent,system,run,status,brand_mentioned,brand_cited,claims_true,claims_false,claims_unknown
+N01,брендовый,Поиск_A,1,ok,1,1,2,0,0
+N02,брендовый,Поиск_A,1,ok,1,0,1,1,0
+I01,информационный,Поиск_A,1,ok,0,0,1,0,1
+N01,брендовый,Поиск_B,1,ok,1,1,2,0,0
+N02,брендовый,Поиск_B,1,ok,0,0,1,0,1
+I01,информационный,Поиск_B,1,unavailable,,,,,
