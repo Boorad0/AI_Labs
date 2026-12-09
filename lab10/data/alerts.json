@@ -1,0 +1,5 @@
+{
+  "ALR-001": {"id": "ALR-001", "rule": "Brute force on SSH", "severity": "high", "source_ip": "203.0.113.42", "asset": "srv-app-01", "time": "2026-11-20T09:14:00", "related_incident": "INC-101"},
+  "ALR-002": {"id": "ALR-002", "rule": "Suspicious attachment opened", "severity": "medium", "source_ip": "192.0.2.15", "asset": "arm-07", "time": "2026-11-21T11:02:00", "related_incident": "INC-102"},
+  "ALR-003": {"id": "ALR-003", "rule": "Port scan from external host", "severity": "low", "source_ip": "198.51.100.7", "asset": "gw-01", "time": "2026-11-22T03:40:00", "related_incident": null}
+}
