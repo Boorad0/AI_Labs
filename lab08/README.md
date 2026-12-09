@@ -77,7 +77,6 @@ TOP_K=          # число фрагментов по умолчанию, 4
 ```
 lab08/
 ├── .env.example
-├── .gitignore
 ├── requirements.txt
 ├── README.md
 ├── src/

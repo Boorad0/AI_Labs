@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "python": "3.11.0",
+  "clients": [
+    "sim",
+    "llm"
+  ],
+  "repeats_llm": 3,
+  "max_rounds": 6,
+  "max_calls": 8,
+  "policy_budget": 5,
+  "temperature": 0,
+  "model": "qwen:latest",
+  "openai": "3.17.0"
+}

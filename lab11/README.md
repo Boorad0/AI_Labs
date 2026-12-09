@@ -97,7 +97,6 @@ lab11/
 ├── README.md
 ├── requirements.txt
 ├── .env.example
-├── .gitignore
 ├── data/
 │   ├── incidents.json         
 │   ├── ip_reputation.json     
@@ -112,9 +111,8 @@ lab11/
 │   ├── run_experiments.py     
 │   ├── plots.py               
 │   └── rag09/                 
-├── tests/test_agent.py        
-├── experiments/               
-└── report/                    
+├── tests/test_agent.py                  
+└── experiments/                   
 ```
 
 **Методика**

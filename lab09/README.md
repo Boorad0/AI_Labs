@@ -77,7 +77,6 @@ lab09/
 ├── README.md
 ├── requirements.txt
 ├── .env.example
-├── .gitignore
 ├── configs/
 │   └── experiments.json
 ├── data/

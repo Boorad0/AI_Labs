@@ -102,7 +102,6 @@ lab10/
 ├── README.md
 ├── requirements.txt
 ├── .env.example
-├── .gitignore
 ├── data/
 │   ├── incidents.json 
 │   ├── ip_reputation.json  

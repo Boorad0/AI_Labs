@@ -123,7 +123,6 @@ AI_Labs/
 │
 ├── lab08/
 │   ├── .env.example
-│   ├── .gitignore
 │   ├── requirements.txt
 │   ├── README.md
 │   ├── src/
@@ -144,7 +143,6 @@ AI_Labs/
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── .env.example
-│   ├── .gitignore
 │   ├── configs/
 │   │   └── experiments.json
 │   ├── data/
@@ -168,7 +166,6 @@ AI_Labs/
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── .env.example
-│   ├── .gitignore
 │   ├── data/
 │   │   ├── incidents.json 
 │   │   ├── ip_reputation.json  
@@ -191,7 +188,6 @@ AI_Labs/
 │   ├── README.md
 │   ├── requirements.txt
 │   ├── .env.example
-│   ├── .gitignore
 │   ├── data/
 │   │   ├── incidents.json         
 │   │   ├── ip_reputation.json     
@@ -208,6 +204,24 @@ AI_Labs/
 │   │   └── rag09/                 
 │   ├── tests/test_agent.py                       
 │   └── experiments/  
+│
+├── lab12/
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── src/
+│   │   ├── agent12_demo.py       
+│   │   ├── policy.py             
+│   │   ├── agent.py              
+│   │   ├── adapter_llm.py        
+│   │   ├── trials.py             
+│   │   └── run_trials.py         
+│   ├── data/
+│   │   ├── synthetic_incidents.json  
+│   │   └── untrusted_documents.json  
+│   ├── tests/test_security.py     
+│   ├── results/
+│   └── docs/threat_model.md
 └── .gitignore
 ```
 
