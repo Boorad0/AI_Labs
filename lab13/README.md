@@ -100,7 +100,7 @@ python scripts/plots.py results/summary.csv results/charts
 python -m unittest discover -s tests -v
 ```
 
-make_templates.py создаёт шаблоны ответов в evidence, collect.py переносит из них поля протокола в data/responses.csv и сохраняет ручную разметку. geo_audit.py - анализатор из методических указаний, в который добавлены сегменты «брендовые» и «небрендовые», итог по обеим системам и путь вывода. stability.py сравнивает run 1 и run 2. Порядок ручного сбора описан в COLLECTION.md.
+make_templates.py создаёт шаблоны ответов в evidence, collect.py переносит из них поля протокола в data/responses.csv и сохраняет ручную разметку. geo_audit.py - анализатор из методических указаний, в который добавлены сегменты «брендовые» и «небрендовые», итог по обеим системам и путь вывода. stability.py сравнивает run 1 и run 2. 
 
 **Происхождение данных**
 
