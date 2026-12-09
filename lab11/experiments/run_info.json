@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "python": "3.11.0",
+  "modes": [
+    "demo",
+    "llm"
+  ],
+  "rounds": [
+    2,
+    4,
+    6
+  ],
+  "repeats": 3,
+  "max_calls": 8,
+  "max_seconds": 180,
+  "temperature": 0,
+  "model": "qwen:latest",
+  "api_host": "localhost:11434",
+  "openai": "3.17.0"
+}
