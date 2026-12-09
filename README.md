@@ -158,6 +158,28 @@ AI_Labs/
 │   │── results/
 │   └── figures/
 │
+├── lab10/
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── data/
+│   │   ├── incidents.json 
+│   │   ├── ip_reputation.json  
+│   │   ├── alerts.json           
+│   │   ├── kb.jsonl            
+│   │   ├── kb_injected.jsonl     
+│   │   └── corpus.jsonl        
+│   ├── src/
+│   │   ├── tools.py            
+│   │   ├── dispatcher.py      
+│   │   ├── kb_search.py         
+│   │   ├── llm_client.py        
+│   │   ├── assistant.py          
+│   │   ├── lab10_demo.py        
+│   │   ├── run_tests.py         
+│   │   └── rag09/              
+│   └── results/
 └── .gitignore
 ```
 

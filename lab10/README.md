@@ -98,7 +98,7 @@ EMBED_MODEL=    # модель эмбеддингов для режима rag, �
 
 **Структура**
 ```
-lab10-tool-calling/
+lab10/
 ├── README.md
 ├── requirements.txt
 ├── .env.example
@@ -119,8 +119,7 @@ lab10-tool-calling/
 │   ├── lab10_demo.py        
 │   ├── run_tests.py         
 │   └── rag09/              
-├── results/
-└── docs/
+└── results/
 ```
 
 **Методика**
