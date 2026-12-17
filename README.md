@@ -23,6 +23,7 @@
 |[Лабораторная №11](./lab11/)|Разработка ИИ-агента и агентного цикла. Agent Loop: планирование действий, инструменты, наблюдения,контроль остановки и информационная безопасность|Выполнена|
 |[Лабораторная №12](./lab12/)|Безопасность больших языковых моделей и ИИ-агентов. Prompt Injection, разграничение доступа, утечки данных и безопасное исполнение инструментов|Выполнена|
 |[Лабораторная №13](./lab13/)|GEO-аудит представленности компании в ответах ИИ-поисковых систем|Выполнена|
+|[Лабораторная №14](./lab14/)|Итоговый проект прикладной ИИ-системы|Выполнена|
 
 
 
@@ -224,6 +225,32 @@ AI_Labs/
 │   ├── tests/test_security.py     
 │   ├── results/
 │   └── docs/threat_model.md
+├──lab14/
+│   ├── README.md                 
+│   ├── requirements.txt          
+│   ├── .env.example              
+│   ├── config/
+│   │   └── settings.json        
+│   ├── data/
+│   │   ├── catalog.json          
+│   │   └── cases.json           
+│   ├── docs/
+│   │   ├── project.md           
+│   │   └── demo.md               
+│   ├── src/
+│   │   ├── assistant.py          
+│   │   ├── main.py               
+│   │   └── evaluate.py           
+│   ├── tests/
+│   │   └── test_assistant.py     
+│   └── results/
+│       ├── summary.json          
+│       ├── comparison.csv        
+│       ├── runs.json            
+│       ├── demo_allowed.json     
+│       ├── demo_denied.json      
+│       └── demo_trace.jsonl      
+│
 └── .gitignore
 ```
 
