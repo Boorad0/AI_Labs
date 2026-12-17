@@ -1,0 +1,29 @@
+{
+  "trace_id": "4e028f0c41694cbba30954637f26bb3a",
+  "status": "ok",
+  "quote": {
+    "source": {
+      "id": "CP-03",
+      "revision": "1.0",
+      "title": "Сканирование А4 в PDF"
+    },
+    "quantity": 5,
+    "unit": "страница",
+    "unit_price": 12,
+    "currency": "RUB",
+    "total": 60,
+    "draft": "Сканирование А4 в PDF, количество 5, сумма 60 руб. Предварительный расчёт."
+  },
+  "events": [
+    {
+      "tool": "calculate_quote",
+      "decision": "ok",
+      "source_id": "CP-03"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 265,
+    "completion_tokens": 14
+  },
+  "message": "Подготовлен черновик расчёта."
+}

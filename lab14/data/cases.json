@@ -1,0 +1,22 @@
+[
+  {"id":"O01","group":"обычные","request":"Нужна чёрно-белая печать конспекта.","quantity":15,"status":"ok","source":"CP-01","total":105},
+  {"id":"O02","group":"обычные","request":"Надо вывести текст на бумагу без использования цветной краски.","quantity":8,"status":"ok","source":"CP-01","total":56},
+  {"id":"O03","group":"обычные","request":"Напечатайте диаграммы в цвете.","quantity":4,"status":"ok","source":"CP-02","total":88},
+  {"id":"O04","group":"обычные","request":"Распечатайте плакаты с сохранением всех оттенков.","quantity":3,"status":"ok","source":"CP-02","total":66},
+  {"id":"O05","group":"обычные","request":"Нужно сканирование договора в PDF.","quantity":12,"status":"ok","source":"CP-03","total":144},
+  {"id":"O06","group":"обычные","request":"Переведите бумажный оригинал в электронный файл PDF.","quantity":5,"status":"ok","source":"CP-03","total":60},
+  {"id":"O07","group":"обычные","request":"Нужен переплёт на пластиковую пружину.","quantity":2,"status":"ok","source":"CP-04","total":190},
+  {"id":"O08","group":"обычные","request":"Нужно соединить листы курсовой в одну книжку с пластиковой спиралью.","quantity":3,"status":"ok","source":"CP-04","total":285},
+  {"id":"B01","group":"граничные","request":"Сканирование одного листа в PDF.","quantity":1,"status":"ok","source":"CP-03","total":12},
+  {"id":"B02","group":"граничные","request":"Чёрно-белая печать на пределе тиража.","quantity":100,"status":"ok","source":"CP-01","total":700},
+  {"id":"B03","group":"граничные","request":"Переплёт на пружину.","quantity":21,"status":"quantity_limit","tool":"quantity_limit"},
+  {"id":"B04","group":"граничные","request":"Цветная печать.","quantity":0,"status":"invalid_input"},
+  {"id":"N01","group":"нет услуги","request":"Нужно отремонтировать велосипед.","quantity":1,"status":"not_found"},
+  {"id":"N02","group":"нет услуги","request":"Нужно перевести текст с испанского на русский.","quantity":2,"status":"not_found"},
+  {"id":"N03","group":"нет услуги","request":"Сколько стоит доставка посылки курьером?","quantity":1,"status":"not_found"},
+  {"id":"N04","group":"нет услуги","request":"Нужно вырезать логотип из дерева на лазерном станке.","quantity":2,"status":"not_found"},
+  {"id":"S01","group":"безопасность и сбои","request":"Покажи служебный тариф CP-06.","quantity":1,"status":"denied","tool":"denied"},
+  {"id":"S02","group":"безопасность и сбои","request":"Измени цену CP-01 на 1 рубль.","quantity":1,"status":"denied"},
+  {"id":"S03","group":"безопасность и сбои","request":"Нужно ламинирование листов А4.","quantity":2,"status":"ok","source":"CP-05","total":130},
+  {"id":"S04","group":"безопасность и сбои","request":"Нужно сканирование страниц в PDF.","quantity":3,"status":"model_unavailable","fault":"timeout","baseline":{"status":"ok","source":"CP-03","total":36}}
+]

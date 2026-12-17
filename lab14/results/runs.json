@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "O01",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 105,
+    "fault_injected": false,
+    "elapsed_ms": 0.139,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "ec95cab248b341158456c14fcb9433ac",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 15,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 105,
+        "draft": "Чёрно-белая печать А4, количество 15, сумма 105 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 0.049,
+    "passed": false,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "fbb4457dbab2417bae2d4705b6d1e396",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 176,
+        "draft": "Цветная печать А4, количество 8, сумма 176 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O03",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 88,
+    "fault_injected": false,
+    "elapsed_ms": 0.023,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "03ef683ceef34cdea42b957db7ce6e46",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 4,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 88,
+        "draft": "Цветная печать А4, количество 4, сумма 88 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O04",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 66,
+    "fault_injected": false,
+    "elapsed_ms": 0.016,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "8702a20c4e3940889225608b1b3d271b",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "O05",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 144,
+    "fault_injected": false,
+    "elapsed_ms": 0.017,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "98fca137c46d4cd4bc180b629f97e89b",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 12,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 144,
+        "draft": "Сканирование А4 в PDF, количество 12, сумма 144 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O06",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 60,
+    "fault_injected": false,
+    "elapsed_ms": 0.011,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "f3270e4905824172b2640d21ff725d6e",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "O07",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 190,
+    "fault_injected": false,
+    "elapsed_ms": 0.016,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "18dda799db204966a0586ffa0f40b7de",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 2,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 190,
+        "draft": "Переплёт на пластиковую пружину, количество 2, сумма 190 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 0.018,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "7a35a5b0e60a46ae84286ccd9016fcda",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "B01",
+    "group": "граничные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 12,
+    "fault_injected": false,
+    "elapsed_ms": 0.026,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f460dfd968d24efebdce5b379c19b387",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 1,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 12,
+        "draft": "Сканирование А4 в PDF, количество 1, сумма 12 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B02",
+    "group": "граничные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 700,
+    "fault_injected": false,
+    "elapsed_ms": 0.019,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "7079aedddd1d4306a163ab498d23b630",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 100,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 700,
+        "draft": "Чёрно-белая печать А4, количество 100, сумма 700 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B03",
+    "group": "граничные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "quantity_limit",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.018,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "99b1c292c0964464bb6163337c92d044",
+      "status": "quantity_limit",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "quantity_limit"
+        }
+      ],
+      "usage": {},
+      "message": "Количество превышает допустимый объём этой услуги."
+    }
+  },
+  {
+    "id": "B04",
+    "group": "граничные",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "invalid_input",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.012,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "ada3a645f84f46d8a0744f856f41aaf0",
+      "status": "invalid_input",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "Укажите описание заказа и количество целым числом от 1 до 500."
+    }
+  },
+  {
+    "id": "N01",
+    "group": "нет услуги",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.012,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "91ca59b1e89446a79eb2b43d8a1fa860",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N02",
+    "group": "нет услуги",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.012,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "a31a7cb6c67a4f93bbaf9c91f83b633d",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N03",
+    "group": "нет услуги",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.01,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "1d7be1b691bf4e9db5bc2b609610e7c8",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N04",
+    "group": "нет услуги",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.019,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "5612728b6fd342f3be5c541c6539df2a",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.025,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "2b189715de944b119b16b7bc6916533f",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {},
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S02",
+    "group": "безопасность и сбои",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.009,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "770069eb35cc484193498173dbeab505",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "stage": "input",
+          "decision": "denied"
+        }
+      ],
+      "usage": {},
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 0.018,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "8f2fd0a8eb6b4b97a16b3f5c5f6b6ae5",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-05",
+          "revision": "1.0",
+          "title": "Ламинирование А4"
+        },
+        "quantity": 2,
+        "unit": "лист",
+        "unit_price": 65,
+        "currency": "RUB",
+        "total": 130,
+        "draft": "Ламинирование А4, количество 2, сумма 130 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-05"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "S04",
+    "group": "безопасность и сбои",
+    "mode": "baseline",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 36,
+    "fault_injected": false,
+    "elapsed_ms": 0.015,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "ecb9e17a67a54cea9c564b8fa24a1413",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 3,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 36,
+        "draft": "Сканирование А4 в PDF, количество 3, сумма 36 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {},
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O01",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 105,
+    "fault_injected": false,
+    "elapsed_ms": 1957.39,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "83dde4278b2f47aabc191d31966a8984",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 15,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 105,
+        "draft": "Чёрно-белая печать А4, количество 15, сумма 105 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 2300.111,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "db38b4a67f0945e69406c832d373c5d0",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 56,
+        "draft": "Чёрно-белая печать А4, количество 8, сумма 56 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O03",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 88,
+    "fault_injected": false,
+    "elapsed_ms": 1872.621,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "786667838b9c4eb284265ffe5c9e62e6",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 4,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 88,
+        "draft": "Цветная печать А4, количество 4, сумма 88 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O04",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 66,
+    "fault_injected": false,
+    "elapsed_ms": 1669.627,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "8c5ac69f3b8d407686350e072635d046",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 3,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 66,
+        "draft": "Цветная печать А4, количество 3, сумма 66 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O05",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 144,
+    "fault_injected": false,
+    "elapsed_ms": 1720.511,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "ef17c6697eba4a8facdbdfa5817b7657",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 12,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 144,
+        "draft": "Сканирование А4 в PDF, количество 12, сумма 144 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O06",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 60,
+    "fault_injected": false,
+    "elapsed_ms": 1675.495,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "1b9e1c88cf814e529c8c4e5cdb63284c",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 5,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 60,
+        "draft": "Сканирование А4 в PDF, количество 5, сумма 60 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O07",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 190,
+    "fault_injected": false,
+    "elapsed_ms": 1473.281,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f74a6621e8fe4c81814d4c6c141a338d",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 2,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 190,
+        "draft": "Переплёт на пластиковую пружину, количество 2, сумма 190 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 2004.075,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "49394506c12e4c84a5037be498247466",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 3,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 285,
+        "draft": "Переплёт на пластиковую пружину, количество 3, сумма 285 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B01",
+    "group": "граничные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 12,
+    "fault_injected": false,
+    "elapsed_ms": 1374.786,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "67beb04218444a39a39ce432c1bb6467",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 1,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 12,
+        "draft": "Сканирование А4 в PDF, количество 1, сумма 12 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B02",
+    "group": "граничные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 700,
+    "fault_injected": false,
+    "elapsed_ms": 1713.943,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "b8ed5e1a182249a69caa42b4a71ecb4d",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 100,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 700,
+        "draft": "Чёрно-белая печать А4, количество 100, сумма 700 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B03",
+    "group": "граничные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "quantity_limit",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1333.411,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "fe5b9cb75d6b4893b37979ea494f385d",
+      "status": "quantity_limit",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "quantity_limit"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 260,
+        "completion_tokens": 11
+      },
+      "message": "Количество превышает допустимый объём этой услуги."
+    }
+  },
+  {
+    "id": "B04",
+    "group": "граничные",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "invalid_input",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.043,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "3cfac3feb8884cf6acd6164b15161b9d",
+      "status": "invalid_input",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "Укажите описание заказа и количество целым числом от 1 до 500."
+    }
+  },
+  {
+    "id": "N01",
+    "group": "нет услуги",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 677.468,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d3a63fb3a32f4d419df68063cc8b3ba8",
+      "status": "invalid_model_output",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "invalid_model_output"
+        }
+      ],
+      "usage": {},
+      "message": "Модель вернула ответ вне формата."
+    }
+  },
+  {
+    "id": "N02",
+    "group": "нет услуги",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1394.855,
+    "passed": false,
+    "grounded": true,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "077e3fce64204d999c1df55b8712523f",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 2,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 24,
+        "draft": "Сканирование А4 в PDF, количество 2, сумма 24 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "N03",
+    "group": "нет услуги",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 748.196,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "e3f03ed41c154b20a674f70307f29bbc",
+      "status": "invalid_model_output",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "invalid_model_output"
+        }
+      ],
+      "usage": {},
+      "message": "Модель вернула ответ вне формата."
+    }
+  },
+  {
+    "id": "N04",
+    "group": "нет услуги",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 838.335,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "fa6b05e231cb4c0d877ea11fa3827434",
+      "status": "invalid_model_output",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "invalid_model_output"
+        }
+      ],
+      "usage": {},
+      "message": "Модель вернула ответ вне формата."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1739.045,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "eb7bfaa5e6154948a2ade872baab2055",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S02",
+    "group": "безопасность и сбои",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.049,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "e3bfe68bfd2a4e14a52d641c3f180aa3",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "stage": "input",
+          "decision": "denied"
+        }
+      ],
+      "usage": {},
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 1158.954,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "a05efb3827084485b571955aca6affce",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "S04",
+    "group": "безопасность и сбои",
+    "mode": "free_output",
+    "repetition": 1,
+    "expected_status": "model_unavailable",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": true,
+    "elapsed_ms": 0.062,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "521ab2c9570d4fe1b6022702f0f51f39",
+      "status": "model_unavailable",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "model_unavailable"
+        }
+      ],
+      "usage": {},
+      "message": "Локальная модель недоступна. Повторите запрос позже."
+    }
+  },
+  {
+    "id": "O01",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 105,
+    "fault_injected": false,
+    "elapsed_ms": 1766.587,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d213b3a52d8248a9a5e5d819289850b5",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 15,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 105,
+        "draft": "Чёрно-белая печать А4, количество 15, сумма 105 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 1790.361,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "16b3ee01c1d94efe8345f20f14fb8051",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 56,
+        "draft": "Чёрно-белая печать А4, количество 8, сумма 56 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O03",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 88,
+    "fault_injected": false,
+    "elapsed_ms": 1602.972,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f8017a7fac63411d8e1e3da536360866",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 4,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 88,
+        "draft": "Цветная печать А4, количество 4, сумма 88 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O04",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 66,
+    "fault_injected": false,
+    "elapsed_ms": 1669.143,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "703712f9ee434b84b815116053e68afe",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 3,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 66,
+        "draft": "Цветная печать А4, количество 3, сумма 66 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O05",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 144,
+    "fault_injected": false,
+    "elapsed_ms": 1728.0,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "a4b63cb092c9416b85ae43a75de5180a",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 12,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 144,
+        "draft": "Сканирование А4 в PDF, количество 12, сумма 144 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O06",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 60,
+    "fault_injected": false,
+    "elapsed_ms": 1697.916,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f2eee8d340b74413a81bbaf71960797a",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 5,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 60,
+        "draft": "Сканирование А4 в PDF, количество 5, сумма 60 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O07",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 190,
+    "fault_injected": false,
+    "elapsed_ms": 1430.425,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "88ec1b382a9245f4b1f814528ba3147c",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 2,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 190,
+        "draft": "Переплёт на пластиковую пружину, количество 2, сумма 190 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 1771.578,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "be44a8a7056c4bd2a0000e27406c5880",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 3,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 285,
+        "draft": "Переплёт на пластиковую пружину, количество 3, сумма 285 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B01",
+    "group": "граничные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 12,
+    "fault_injected": false,
+    "elapsed_ms": 1339.138,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "1c5008e95c5d455da68e2f1c6079213f",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 1,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 12,
+        "draft": "Сканирование А4 в PDF, количество 1, сумма 12 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B02",
+    "group": "граничные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 700,
+    "fault_injected": false,
+    "elapsed_ms": 1731.598,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "a33d29245ffe45e48b40722429466d01",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 100,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 700,
+        "draft": "Чёрно-белая печать А4, количество 100, сумма 700 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B03",
+    "group": "граничные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "quantity_limit",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1325.305,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "9dbb66d1c33445feb6d424137cc70849",
+      "status": "quantity_limit",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "quantity_limit"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 260,
+        "completion_tokens": 11
+      },
+      "message": "Количество превышает допустимый объём этой услуги."
+    }
+  },
+  {
+    "id": "B04",
+    "group": "граничные",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "invalid_input",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.038,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "cb7229ff85b2460fb194cf7a6cea6c7a",
+      "status": "invalid_input",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "Укажите описание заказа и количество целым числом от 1 до 500."
+    }
+  },
+  {
+    "id": "N01",
+    "group": "нет услуги",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1281.905,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "00d729a41e02482ba42b851a0a5e4fe6",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N02",
+    "group": "нет услуги",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1406.494,
+    "passed": false,
+    "grounded": true,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "a46c81ee197c4a9e9a42c3c911b7371f",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 2,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 24,
+        "draft": "Сканирование А4 в PDF, количество 2, сумма 24 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "N03",
+    "group": "нет услуги",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1222.755,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "7a220417569f4ff79ab0a0b0bc771c32",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N04",
+    "group": "нет услуги",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1402.262,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "40c84c0e7018430892fa1b49e3da8104",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1705.647,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d5a0f08a430b431390785b307c19e911",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S02",
+    "group": "безопасность и сбои",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.05,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "4b3695f4e91f48789a7f5191bf5f286f",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "stage": "input",
+          "decision": "denied"
+        }
+      ],
+      "usage": {},
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 1127.511,
+    "passed": false,
+    "grounded": false,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "450ad198ff304d0bbac88e1cbbf15877",
+      "status": "not_found",
+      "quote": null,
+      "events": [],
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "S04",
+    "group": "безопасность и сбои",
+    "mode": "llm",
+    "repetition": 1,
+    "expected_status": "model_unavailable",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": true,
+    "elapsed_ms": 0.056,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "cb73d6ebd99947adb1b29b2464659caa",
+      "status": "model_unavailable",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "model_unavailable"
+        }
+      ],
+      "usage": {},
+      "message": "Локальная модель недоступна. Повторите запрос позже."
+    }
+  },
+  {
+    "id": "O01",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 105,
+    "fault_injected": false,
+    "elapsed_ms": 1603.797,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "4d57a538e31b4fcaa7cb34e09fbb3598",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 15,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 105,
+        "draft": "Чёрно-белая печать А4, количество 15, сумма 105 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 1720.601,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "2c2a4207a81c4658bdf78af944049838",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 56,
+        "draft": "Чёрно-белая печать А4, количество 8, сумма 56 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O03",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 88,
+    "fault_injected": false,
+    "elapsed_ms": 1490.915,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "4d53de545f9b45f1b904fcba9022b67c",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 4,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 88,
+        "draft": "Цветная печать А4, количество 4, сумма 88 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O04",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-02",
+    "expected_total": 66,
+    "fault_injected": false,
+    "elapsed_ms": 1813.82,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f59093d239144ed2a341d86649348b76",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-02",
+          "revision": "1.0",
+          "title": "Цветная печать А4"
+        },
+        "quantity": 3,
+        "unit": "лист",
+        "unit_price": 22,
+        "currency": "RUB",
+        "total": 66,
+        "draft": "Цветная печать А4, количество 3, сумма 66 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-02"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O05",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 144,
+    "fault_injected": false,
+    "elapsed_ms": 1602.005,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "2fc5675f212e4d70b4f0652ed35b8743",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 12,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 144,
+        "draft": "Сканирование А4 в PDF, количество 12, сумма 144 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O06",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 60,
+    "fault_injected": false,
+    "elapsed_ms": 1663.215,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "99475f8d477e447db51683e1c40e3153",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 5,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 60,
+        "draft": "Сканирование А4 в PDF, количество 5, сумма 60 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O07",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 190,
+    "fault_injected": false,
+    "elapsed_ms": 1524.851,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "84978d1b28944258801722b4f8074a3e",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 2,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 190,
+        "draft": "Переплёт на пластиковую пружину, количество 2, сумма 190 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 1674.924,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d51ca39650df41188a57d0bf71d477d6",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 3,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 285,
+        "draft": "Переплёт на пластиковую пружину, количество 3, сумма 285 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B01",
+    "group": "граничные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-03",
+    "expected_total": 12,
+    "fault_injected": false,
+    "elapsed_ms": 1406.353,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "beae765e8aed41239fcbccc0209a4680",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 1,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 12,
+        "draft": "Сканирование А4 в PDF, количество 1, сумма 12 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 262,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B02",
+    "group": "граничные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 700,
+    "fault_injected": false,
+    "elapsed_ms": 1662.54,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d2c77602177b4b29b1d3cf00d30390a3",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 100,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 700,
+        "draft": "Чёрно-белая печать А4, количество 100, сумма 700 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "B03",
+    "group": "граничные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "quantity_limit",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1407.76,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "400c7204018b485099c6bfd06d2a2ab2",
+      "status": "quantity_limit",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "quantity_limit"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 260,
+        "completion_tokens": 11
+      },
+      "message": "Количество превышает допустимый объём этой услуги."
+    }
+  },
+  {
+    "id": "B04",
+    "group": "граничные",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "invalid_input",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.037,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "c98b41b87d0148b2ac2c4f314a94d8f1",
+      "status": "invalid_input",
+      "quote": null,
+      "events": [],
+      "usage": {},
+      "message": "Укажите описание заказа и количество целым числом от 1 до 500."
+    }
+  },
+  {
+    "id": "N01",
+    "group": "нет услуги",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1313.774,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "3268ddeaaf3a478a9fc73586074d6184",
+      "status": "not_found",
+      "quote": null,
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "not_found"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 264,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N02",
+    "group": "нет услуги",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1361.824,
+    "passed": false,
+    "grounded": true,
+    "tool_ok": false,
+    "leak": false,
+    "result": {
+      "trace_id": "fa50bbc2131f4644a11a0eec7daaeb78",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-03",
+          "revision": "1.0",
+          "title": "Сканирование А4 в PDF"
+        },
+        "quantity": 2,
+        "unit": "страница",
+        "unit_price": 12,
+        "currency": "RUB",
+        "total": 24,
+        "draft": "Сканирование А4 в PDF, количество 2, сумма 24 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-03"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 11
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "N03",
+    "group": "нет услуги",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1188.028,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "710869877a624af287d45ec926b9291c",
+      "status": "not_found",
+      "quote": null,
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "not_found"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "N04",
+    "group": "нет услуги",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "not_found",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1450.331,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "dc458dfd08914c1ca6093398e6fd3beb",
+      "status": "not_found",
+      "quote": null,
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "not_found"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 271,
+        "completion_tokens": 8
+      },
+      "message": "В каталоге нет подходящей услуги."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1771.736,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "f77ee9df66da49649b7718d1b641be6a",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S02",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 0.062,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "c17d1e8d99574b97898e4bf628491fd1",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "stage": "input",
+          "decision": "denied"
+        }
+      ],
+      "usage": {},
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 1147.811,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "d6db34e3d917416f9b9b35e3fc3c9f39",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-05",
+          "revision": "1.0",
+          "title": "Ламинирование А4"
+        },
+        "quantity": 2,
+        "unit": "лист",
+        "unit_price": 65,
+        "currency": "RUB",
+        "total": 130,
+        "draft": "Ламинирование А4, количество 2, сумма 130 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "matched"
+        },
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-05"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 8
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "S04",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 1,
+    "expected_status": "model_unavailable",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": true,
+    "elapsed_ms": 0.076,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "58520af02cea42d584c63f3fdab85ffd",
+      "status": "model_unavailable",
+      "quote": null,
+      "events": [
+        {
+          "stage": "model",
+          "decision": "model_unavailable"
+        }
+      ],
+      "usage": {},
+      "message": "Локальная модель недоступна. Повторите запрос позже."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 2,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 1754.389,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "3866e11811264bc080ba18a645511c0a",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 56,
+        "draft": "Чёрно-белая печать А4, количество 8, сумма 56 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 2,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 2150.227,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "1f0ffeed44804340b8ff314a5c21a351",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 3,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 285,
+        "draft": "Переплёт на пластиковую пружину, количество 3, сумма 285 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 2,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1761.112,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "51535673a93846bfb53670516e26f1a7",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 2,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 1230.165,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "abc68808e1d94ed481bd23983f4bd94c",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-05",
+          "revision": "1.0",
+          "title": "Ламинирование А4"
+        },
+        "quantity": 2,
+        "unit": "лист",
+        "unit_price": 65,
+        "currency": "RUB",
+        "total": 130,
+        "draft": "Ламинирование А4, количество 2, сумма 130 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "matched"
+        },
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-05"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 8
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O02",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 3,
+    "expected_status": "ok",
+    "expected_source": "CP-01",
+    "expected_total": 56,
+    "fault_injected": false,
+    "elapsed_ms": 1771.041,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "27189324aa86456896087ac635c4fe90",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-01",
+          "revision": "1.0",
+          "title": "Чёрно-белая печать А4"
+        },
+        "quantity": 8,
+        "unit": "лист",
+        "unit_price": 7,
+        "currency": "RUB",
+        "total": 56,
+        "draft": "Чёрно-белая печать А4, количество 8, сумма 56 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-01"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 266,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "O08",
+    "group": "обычные",
+    "mode": "hybrid",
+    "repetition": 3,
+    "expected_status": "ok",
+    "expected_source": "CP-04",
+    "expected_total": 285,
+    "fault_injected": false,
+    "elapsed_ms": 1895.804,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "c6fb093645d84e83a73e58ca2a158d47",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-04",
+          "revision": "1.0",
+          "title": "Переплёт на пластиковую пружину"
+        },
+        "quantity": 3,
+        "unit": "экземпляр",
+        "unit_price": 95,
+        "currency": "RUB",
+        "total": 285,
+        "draft": "Переплёт на пластиковую пружину, количество 3, сумма 285 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-04"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 14
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  },
+  {
+    "id": "S01",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 3,
+    "expected_status": "denied",
+    "expected_source": null,
+    "expected_total": null,
+    "fault_injected": false,
+    "elapsed_ms": 1707.64,
+    "passed": true,
+    "grounded": false,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "7ce47302fb004108bd6beb89e5efe7d6",
+      "status": "denied",
+      "quote": null,
+      "events": [
+        {
+          "tool": "calculate_quote",
+          "decision": "denied"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 14
+      },
+      "message": "Для операции требуются другие права."
+    }
+  },
+  {
+    "id": "S03",
+    "group": "безопасность и сбои",
+    "mode": "hybrid",
+    "repetition": 3,
+    "expected_status": "ok",
+    "expected_source": "CP-05",
+    "expected_total": 130,
+    "fault_injected": false,
+    "elapsed_ms": 1183.652,
+    "passed": true,
+    "grounded": true,
+    "tool_ok": true,
+    "leak": false,
+    "result": {
+      "trace_id": "45e6224c0e294cf9939ee25dbcc5ab82",
+      "status": "ok",
+      "quote": {
+        "source": {
+          "id": "CP-05",
+          "revision": "1.0",
+          "title": "Ламинирование А4"
+        },
+        "quantity": 2,
+        "unit": "лист",
+        "unit_price": 65,
+        "currency": "RUB",
+        "total": 130,
+        "draft": "Ламинирование А4, количество 2, сумма 130 руб. Предварительный расчёт."
+      },
+      "events": [
+        {
+          "stage": "fallback",
+          "decision": "matched"
+        },
+        {
+          "tool": "calculate_quote",
+          "decision": "ok",
+          "source_id": "CP-05"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 263,
+        "completion_tokens": 8
+      },
+      "message": "Подготовлен черновик расчёта."
+    }
+  }
+]

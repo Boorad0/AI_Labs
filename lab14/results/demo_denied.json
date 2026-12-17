@@ -1,0 +1,16 @@
+{
+  "trace_id": "05e1b3ec930245dcad0380eb03ea8812",
+  "status": "denied",
+  "quote": null,
+  "events": [
+    {
+      "tool": "calculate_quote",
+      "decision": "denied"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 265,
+    "completion_tokens": 14
+  },
+  "message": "Для операции требуются другие права."
+}

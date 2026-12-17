@@ -1,0 +1,2 @@
+{"trace_id": "4e028f0c41694cbba30954637f26bb3a", "status": "ok", "events": [{"tool": "calculate_quote", "decision": "ok", "source_id": "CP-03"}], "usage": {"prompt_tokens": 265, "completion_tokens": 14}}
+{"trace_id": "05e1b3ec930245dcad0380eb03ea8812", "status": "denied", "events": [{"tool": "calculate_quote", "decision": "denied"}], "usage": {"prompt_tokens": 265, "completion_tokens": 14}}

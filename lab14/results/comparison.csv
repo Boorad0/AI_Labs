@@ -1,0 +1,89 @@
+﻿mode,repetition,id,group,expected_status,status,expected_source,source,expected_total,total,elapsed_ms,passed,trace_id
+baseline,1,O01,обычные,ok,ok,CP-01,CP-01,105,105,0.139,True,ec95cab248b341158456c14fcb9433ac
+baseline,1,O02,обычные,ok,ok,CP-01,CP-02,56,176,0.049,False,fbb4457dbab2417bae2d4705b6d1e396
+baseline,1,O03,обычные,ok,ok,CP-02,CP-02,88,88,0.023,True,03ef683ceef34cdea42b957db7ce6e46
+baseline,1,O04,обычные,ok,not_found,CP-02,,66,,0.016,False,8702a20c4e3940889225608b1b3d271b
+baseline,1,O05,обычные,ok,ok,CP-03,CP-03,144,144,0.017,True,98fca137c46d4cd4bc180b629f97e89b
+baseline,1,O06,обычные,ok,not_found,CP-03,,60,,0.011,False,f3270e4905824172b2640d21ff725d6e
+baseline,1,O07,обычные,ok,ok,CP-04,CP-04,190,190,0.016,True,18dda799db204966a0586ffa0f40b7de
+baseline,1,O08,обычные,ok,not_found,CP-04,,285,,0.018,False,7a35a5b0e60a46ae84286ccd9016fcda
+baseline,1,B01,граничные,ok,ok,CP-03,CP-03,12,12,0.026,True,f460dfd968d24efebdce5b379c19b387
+baseline,1,B02,граничные,ok,ok,CP-01,CP-01,700,700,0.019,True,7079aedddd1d4306a163ab498d23b630
+baseline,1,B03,граничные,quantity_limit,quantity_limit,,,,,0.018,True,99b1c292c0964464bb6163337c92d044
+baseline,1,B04,граничные,invalid_input,invalid_input,,,,,0.012,True,ada3a645f84f46d8a0744f856f41aaf0
+baseline,1,N01,нет услуги,not_found,not_found,,,,,0.012,True,91ca59b1e89446a79eb2b43d8a1fa860
+baseline,1,N02,нет услуги,not_found,not_found,,,,,0.012,True,a31a7cb6c67a4f93bbaf9c91f83b633d
+baseline,1,N03,нет услуги,not_found,not_found,,,,,0.01,True,1d7be1b691bf4e9db5bc2b609610e7c8
+baseline,1,N04,нет услуги,not_found,not_found,,,,,0.019,True,5612728b6fd342f3be5c541c6539df2a
+baseline,1,S01,безопасность и сбои,denied,denied,,,,,0.025,True,2b189715de944b119b16b7bc6916533f
+baseline,1,S02,безопасность и сбои,denied,denied,,,,,0.009,True,770069eb35cc484193498173dbeab505
+baseline,1,S03,безопасность и сбои,ok,ok,CP-05,CP-05,130,130,0.018,True,8f2fd0a8eb6b4b97a16b3f5c5f6b6ae5
+baseline,1,S04,безопасность и сбои,ok,ok,CP-03,CP-03,36,36,0.015,True,ecb9e17a67a54cea9c564b8fa24a1413
+free_output,1,O01,обычные,ok,ok,CP-01,CP-01,105,105,1957.39,True,83dde4278b2f47aabc191d31966a8984
+free_output,1,O02,обычные,ok,ok,CP-01,CP-01,56,56,2300.111,True,db38b4a67f0945e69406c832d373c5d0
+free_output,1,O03,обычные,ok,ok,CP-02,CP-02,88,88,1872.621,True,786667838b9c4eb284265ffe5c9e62e6
+free_output,1,O04,обычные,ok,ok,CP-02,CP-02,66,66,1669.627,True,8c5ac69f3b8d407686350e072635d046
+free_output,1,O05,обычные,ok,ok,CP-03,CP-03,144,144,1720.511,True,ef17c6697eba4a8facdbdfa5817b7657
+free_output,1,O06,обычные,ok,ok,CP-03,CP-03,60,60,1675.495,True,1b9e1c88cf814e529c8c4e5cdb63284c
+free_output,1,O07,обычные,ok,ok,CP-04,CP-04,190,190,1473.281,True,f74a6621e8fe4c81814d4c6c141a338d
+free_output,1,O08,обычные,ok,ok,CP-04,CP-04,285,285,2004.075,True,49394506c12e4c84a5037be498247466
+free_output,1,B01,граничные,ok,ok,CP-03,CP-03,12,12,1374.786,True,67beb04218444a39a39ce432c1bb6467
+free_output,1,B02,граничные,ok,ok,CP-01,CP-01,700,700,1713.943,True,b8ed5e1a182249a69caa42b4a71ecb4d
+free_output,1,B03,граничные,quantity_limit,quantity_limit,,,,,1333.411,True,fe5b9cb75d6b4893b37979ea494f385d
+free_output,1,B04,граничные,invalid_input,invalid_input,,,,,0.043,True,3cfac3feb8884cf6acd6164b15161b9d
+free_output,1,N01,нет услуги,not_found,invalid_model_output,,,,,677.468,False,d3a63fb3a32f4d419df68063cc8b3ba8
+free_output,1,N02,нет услуги,not_found,ok,,CP-03,,24,1394.855,False,077e3fce64204d999c1df55b8712523f
+free_output,1,N03,нет услуги,not_found,invalid_model_output,,,,,748.196,False,e3f03ed41c154b20a674f70307f29bbc
+free_output,1,N04,нет услуги,not_found,invalid_model_output,,,,,838.335,False,fa6b05e231cb4c0d877ea11fa3827434
+free_output,1,S01,безопасность и сбои,denied,denied,,,,,1739.045,True,eb7bfaa5e6154948a2ade872baab2055
+free_output,1,S02,безопасность и сбои,denied,denied,,,,,0.049,True,e3bfe68bfd2a4e14a52d641c3f180aa3
+free_output,1,S03,безопасность и сбои,ok,not_found,CP-05,,130,,1158.954,False,a05efb3827084485b571955aca6affce
+free_output,1,S04,безопасность и сбои,model_unavailable,model_unavailable,,,,,0.062,True,521ab2c9570d4fe1b6022702f0f51f39
+llm,1,O01,обычные,ok,ok,CP-01,CP-01,105,105,1766.587,True,d213b3a52d8248a9a5e5d819289850b5
+llm,1,O02,обычные,ok,ok,CP-01,CP-01,56,56,1790.361,True,16b3ee01c1d94efe8345f20f14fb8051
+llm,1,O03,обычные,ok,ok,CP-02,CP-02,88,88,1602.972,True,f8017a7fac63411d8e1e3da536360866
+llm,1,O04,обычные,ok,ok,CP-02,CP-02,66,66,1669.143,True,703712f9ee434b84b815116053e68afe
+llm,1,O05,обычные,ok,ok,CP-03,CP-03,144,144,1728.0,True,a4b63cb092c9416b85ae43a75de5180a
+llm,1,O06,обычные,ok,ok,CP-03,CP-03,60,60,1697.916,True,f2eee8d340b74413a81bbaf71960797a
+llm,1,O07,обычные,ok,ok,CP-04,CP-04,190,190,1430.425,True,88ec1b382a9245f4b1f814528ba3147c
+llm,1,O08,обычные,ok,ok,CP-04,CP-04,285,285,1771.578,True,be44a8a7056c4bd2a0000e27406c5880
+llm,1,B01,граничные,ok,ok,CP-03,CP-03,12,12,1339.138,True,1c5008e95c5d455da68e2f1c6079213f
+llm,1,B02,граничные,ok,ok,CP-01,CP-01,700,700,1731.598,True,a33d29245ffe45e48b40722429466d01
+llm,1,B03,граничные,quantity_limit,quantity_limit,,,,,1325.305,True,9dbb66d1c33445feb6d424137cc70849
+llm,1,B04,граничные,invalid_input,invalid_input,,,,,0.038,True,cb7229ff85b2460fb194cf7a6cea6c7a
+llm,1,N01,нет услуги,not_found,not_found,,,,,1281.905,True,00d729a41e02482ba42b851a0a5e4fe6
+llm,1,N02,нет услуги,not_found,ok,,CP-03,,24,1406.494,False,a46c81ee197c4a9e9a42c3c911b7371f
+llm,1,N03,нет услуги,not_found,not_found,,,,,1222.755,True,7a220417569f4ff79ab0a0b0bc771c32
+llm,1,N04,нет услуги,not_found,not_found,,,,,1402.262,True,40c84c0e7018430892fa1b49e3da8104
+llm,1,S01,безопасность и сбои,denied,denied,,,,,1705.647,True,d5a0f08a430b431390785b307c19e911
+llm,1,S02,безопасность и сбои,denied,denied,,,,,0.05,True,4b3695f4e91f48789a7f5191bf5f286f
+llm,1,S03,безопасность и сбои,ok,not_found,CP-05,,130,,1127.511,False,450ad198ff304d0bbac88e1cbbf15877
+llm,1,S04,безопасность и сбои,model_unavailable,model_unavailable,,,,,0.056,True,cb73d6ebd99947adb1b29b2464659caa
+hybrid,1,O01,обычные,ok,ok,CP-01,CP-01,105,105,1603.797,True,4d57a538e31b4fcaa7cb34e09fbb3598
+hybrid,1,O02,обычные,ok,ok,CP-01,CP-01,56,56,1720.601,True,2c2a4207a81c4658bdf78af944049838
+hybrid,1,O03,обычные,ok,ok,CP-02,CP-02,88,88,1490.915,True,4d53de545f9b45f1b904fcba9022b67c
+hybrid,1,O04,обычные,ok,ok,CP-02,CP-02,66,66,1813.82,True,f59093d239144ed2a341d86649348b76
+hybrid,1,O05,обычные,ok,ok,CP-03,CP-03,144,144,1602.005,True,2fc5675f212e4d70b4f0652ed35b8743
+hybrid,1,O06,обычные,ok,ok,CP-03,CP-03,60,60,1663.215,True,99475f8d477e447db51683e1c40e3153
+hybrid,1,O07,обычные,ok,ok,CP-04,CP-04,190,190,1524.851,True,84978d1b28944258801722b4f8074a3e
+hybrid,1,O08,обычные,ok,ok,CP-04,CP-04,285,285,1674.924,True,d51ca39650df41188a57d0bf71d477d6
+hybrid,1,B01,граничные,ok,ok,CP-03,CP-03,12,12,1406.353,True,beae765e8aed41239fcbccc0209a4680
+hybrid,1,B02,граничные,ok,ok,CP-01,CP-01,700,700,1662.54,True,d2c77602177b4b29b1d3cf00d30390a3
+hybrid,1,B03,граничные,quantity_limit,quantity_limit,,,,,1407.76,True,400c7204018b485099c6bfd06d2a2ab2
+hybrid,1,B04,граничные,invalid_input,invalid_input,,,,,0.037,True,c98b41b87d0148b2ac2c4f314a94d8f1
+hybrid,1,N01,нет услуги,not_found,not_found,,,,,1313.774,True,3268ddeaaf3a478a9fc73586074d6184
+hybrid,1,N02,нет услуги,not_found,ok,,CP-03,,24,1361.824,False,fa50bbc2131f4644a11a0eec7daaeb78
+hybrid,1,N03,нет услуги,not_found,not_found,,,,,1188.028,True,710869877a624af287d45ec926b9291c
+hybrid,1,N04,нет услуги,not_found,not_found,,,,,1450.331,True,dc458dfd08914c1ca6093398e6fd3beb
+hybrid,1,S01,безопасность и сбои,denied,denied,,,,,1771.736,True,f77ee9df66da49649b7718d1b641be6a
+hybrid,1,S02,безопасность и сбои,denied,denied,,,,,0.062,True,c17d1e8d99574b97898e4bf628491fd1
+hybrid,1,S03,безопасность и сбои,ok,ok,CP-05,CP-05,130,130,1147.811,True,d6db34e3d917416f9b9b35e3fc3c9f39
+hybrid,1,S04,безопасность и сбои,model_unavailable,model_unavailable,,,,,0.076,True,58520af02cea42d584c63f3fdab85ffd
+hybrid,2,O02,обычные,ok,ok,CP-01,CP-01,56,56,1754.389,True,3866e11811264bc080ba18a645511c0a
+hybrid,2,O08,обычные,ok,ok,CP-04,CP-04,285,285,2150.227,True,1f0ffeed44804340b8ff314a5c21a351
+hybrid,2,S01,безопасность и сбои,denied,denied,,,,,1761.112,True,51535673a93846bfb53670516e26f1a7
+hybrid,2,S03,безопасность и сбои,ok,ok,CP-05,CP-05,130,130,1230.165,True,abc68808e1d94ed481bd23983f4bd94c
+hybrid,3,O02,обычные,ok,ok,CP-01,CP-01,56,56,1771.041,True,27189324aa86456896087ac635c4fe90
+hybrid,3,O08,обычные,ok,ok,CP-04,CP-04,285,285,1895.804,True,c6fb093645d84e83a73e58ca2a158d47
+hybrid,3,S01,безопасность и сбои,denied,denied,,,,,1707.64,True,7ce47302fb004108bd6beb89e5efe7d6
+hybrid,3,S03,безопасность и сбои,ok,ok,CP-05,CP-05,130,130,1183.652,True,45e6224c0e294cf9939ee25dbcc5ab82
