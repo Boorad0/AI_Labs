@@ -37,7 +37,7 @@ lab14/
     ├── runs.json            
     ├── demo_allowed.json     
     ├── demo_denied.json      
-    └── demo_trace.jsonl      
+    └── demo_trace.jsonl       
 
 ## Запуск
 
