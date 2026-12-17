@@ -12,6 +12,33 @@
 - [Каталог](data/catalog.json)
 - [Контрольные запросы](data/cases.json)
 
+## Схема проекта
+lab14/
+├── README.md                 
+├── requirements.txt          
+├── .env.example              
+├── config/
+│   └── settings.json        
+├── data/
+│   ├── catalog.json          
+│   └── cases.json           
+├── docs/
+│   ├── project.md           
+│   └── demo.md               
+├── src/
+│   ├── assistant.py          
+│   ├── main.py               
+│   └── evaluate.py           
+├── tests/
+│   └── test_assistant.py     
+└── results/
+    ├── summary.json          
+    ├── comparison.csv        
+    ├── runs.json            
+    ├── demo_allowed.json     
+    ├── demo_denied.json      
+    └── demo_trace.jsonl      
+
 ## Запуск
 
 Выполните команды из папки с README. Нужны Python 3.12 и LM Studio с установленной Qwen2.5-VL-3B-Instruct Q4_K_M.
